@@ -1,0 +1,5 @@
+{"input": "Hello, what can you do?", "expected_contains": ["help", "assist"]}
+{"input": "Can you query the database?", "expected_contains": ["database", "query"]}
+{"input": "What's 2+2?", "expected_contains": ["4", "four"]}
+{"input": "Tell me about yourself", "expected_contains": ["AI", "assistant"]}
+
